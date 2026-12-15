@@ -1,20 +1,17 @@
-# KAARYOVA – Official Public Application Downloads
+# KAARYOVA – Public Application Downloads
 
 **KAARYOVA** (*Where Work Clicks and Talent Kicks*) is an enterprise Human Resource Management System (HRMS).
 
-- **Live Web Application (Recommended):** https://kaaryova-web.onrender.com
+- **Web Application:** https://kaaryova-web.onrender.com
 
-## Downloadable Builds (`v1.0.0`)
+## Latest Evaluation Release (`v1.1.0`)
 
-### Windows Desktop (x64 — Offline Edition)
-- **Installer (`KAARYOVA-Setup-x64.exe`)**: Per-user Windows installer (`%LOCALAPPDATA%\Programs\KAARYOVA`) bundling FastAPI, Next.js standalone, SQLite persistence (`%LOCALAPPDATA%\KAARYOVA\data\`), and optional local Ollama AI detection.
-- **Portable (`KAARYOVA-Portable-x64.zip`)**: Extract and launch without an installation wizard.
-- **Security Notice**: These are **unsigned demonstration builds** (no commercial Authenticode certificate). Windows Defender SmartScreen may display an "Unknown Publisher" prompt. For zero-install access without prompts, use the live HTTPS website above.
+### Windows (`x64` Offline Desktop)
+- **`KAARYOVA-Setup-x64.exe`** (228,355,400 bytes · SHA-256 `1FF2FD86F42C8AD06637729E7904CF4E763EC80B39215034C77288319C435C70`)
+- **`KAARYOVA-Portable-x64.zip`** (285,274,381 bytes · SHA-256 `2243CA3C3CE86B7F9A25A5DEEF56EF055D5CBC135CFB0C8C935A7AE7C3222C44`)
 
-### Android Mobile App (Testing APK)
-- **APK (`KAARYOVA-debug.apk`)**: **Testing build — NOT a Google Play Store release.**
-- Automatically launches with a branded KAARYOVA splash screen and connects directly to **https://kaaryova-web.onrender.com** (Login / Register and full HRMS).
-- Optional Windows LAN pairing remains available under Android **Advanced Connection Settings** (long-press the KAARYOVA app icon -> *Server Settings*, or when offline).
+### Android (`io.kaaryova.hrms`)
+- **`KAARYOVA-v1.1.0-eval-release.apk`** (3,790,132 bytes · SHA-256 `14AD68982E15C7BBB08120A5E8F7ACBDDF43E7DA601BA59D1B2289B569C4E3D2`)
 
-## Security
-This repository hosts public release binaries and installation notes only. No application source code, environment configuration, database files, or account credentials are stored here.
+## Previous Release (`v1.0.0`)
+- Preserved untouched under release tag `v1.0.0`.
