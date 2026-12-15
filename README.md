@@ -14,7 +14,7 @@
 ### Android Mobile App (Testing APK)
 - **APK (`KAARYOVA-debug.apk`)**: **Testing build — NOT a Google Play Store release.**
 - Automatically launches with a branded KAARYOVA splash screen and connects directly to **https://kaaryova-web.onrender.com** (Login / Register and full HRMS).
-- Optional Windows LAN pairing remains available under Android **Advanced Connection Settings** (long-press the KAARYOVA app icon → *Server Settings*, or when offline).
+- Optional Windows LAN pairing remains available under Android **Advanced Connection Settings** (long-press the KAARYOVA app icon -> *Server Settings*, or when offline).
 
 ## Security
 This repository hosts public release binaries and installation notes only. No application source code, environment configuration, database files, or account credentials are stored here.
